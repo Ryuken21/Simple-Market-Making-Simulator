@@ -16,4 +16,5 @@ The simulator processes orders a round at a time. It then checks if the conditio
 - Matplotlib
 
 #Conclusion
+
 This project uses a simplified model of market making for learning purposes and does not capture all the complexities of real financial markets. It could be extended with more realistic order flow, additional market-making features, and tests across a wider range of scenarios.
